@@ -19,9 +19,6 @@ El workshop complementa la presentación *«MLflow 3.0: Crea, evalúa y desplieg
 | `02_Evaluacion.ipynb` | Evaluación de LLMs con judges integrados y scorers personalizados |
 | `03_Prompt_Registry.ipynb` | Versionado de prompts y aliases (`staging`, `produccion`, etc.) |
 | `04_ML_Clasico.ipynb` | Autolog de sklearn y registro de modelos en Unity Catalog |
-| `05_Preparacion_Demo.ipynb` | *(Presentadores)* Pobla datos para demo en vivo en el UI de Databricks |
-| `GUION_PRESENTACION.md` | Guion de la sesión: slides, demo en UI y checklist |
-| `MLFlow_30_Crea_evalúa_y_despliega_IA/` | Notas y contenido exportado de las diapositivas |
 
 ## Requisitos previos
 
@@ -74,19 +71,11 @@ Si alguna celda de setup falla (versión de MLflow, acceso al modelo, permisos d
 | Prompts | `mlflow.genai.register_prompt()`, `load_prompt()`, `set_prompt_alias()` |
 | ML clásico | `mlflow.sklearn.autolog()`, registro en Unity Catalog (`main.default`) |
 
-## Para presentadores
-
-La demo en vivo está diseñada para mostrarse desde el **UI de Databricks**, no ejecutando notebooks frente a la audiencia. Los asistentes replican el ejercicio por su cuenta con los notebooks del repo.
-
-1. **Un día antes o ~1 h antes:** ejecuta todas las celdas de `05_Preparacion_Demo.ipynb` en un cluster ML 15.4+. Esto genera traces, resultados de evaluación, una sesión en la Review App y prompts versionados en el experimento `workshop_mlflow3_demo`.
-2. Sigue el checklist y las URLs en `GUION_PRESENTACION.md`.
-3. Ten listas las pestañas del navegador: Experiments (Traces / Evaluation), Review App, Prompt Registry en Unity Catalog.
 
 ## Recursos adicionales
 
 - [MLflow 3.0: unified AI experimentation, observability and governance](https://www.databricks.com/es/blog/mlflow-30-unified-ai-experimentation-observability-and-governance) (blog Databricks)
 - Documentación oficial de [MLflow](https://mlflow.org/docs/latest/)
-- Diapositivas del taller: carpeta `MLFlow_30_Crea_evalúa_y_despliega_IA/`
 
 ## Licencia y uso
 
